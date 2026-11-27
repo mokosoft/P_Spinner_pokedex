@@ -1,0 +1,43 @@
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+*.env
+
+#Datos del agente y Resultados de Exe
+CLAUDE.md
+.claude
+CLAUDE.md.kit
+manuales/
+salida/
+scripts/
+
+# Credenciales de Kubernetes
+kubeconfig
+*.kubeconfig
+.kube/
+
+# Llaves y certificados
+*.pem
+*.key
+*.crt
+*.gpg
+*.asc
+
+# Backups y datos generados
+backups/
+*.tar.gz
+*.sql
+*.sql.gz
+
+# Logs
+*.log
+logs/
+
+# Sistema/editor
+.DS_Store
+.vscode/
+*.swp
+
+# Configuración local sensible de Claude Code
+.claude/settings.local.json

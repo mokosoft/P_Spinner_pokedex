@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  bg_ficha_flotante.xml — Fondo de la ventana flotante (PopupWindow) con la ficha
+  del Pokémon. Usa los mismos valores que el contenedor de un diálogo Material 3:
+  color colorSurfaceContainerHigh y esquinas de 28 dp (forma ExtraLarge).
+  La forma del fondo también define el contorno de la ventana: con setElevation()
+  Android dibuja la sombra siguiendo estas esquinas redondeadas.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="?attr/colorSurfaceContainerHigh" />
+    <corners android:radius="28dp" />
+</shape>

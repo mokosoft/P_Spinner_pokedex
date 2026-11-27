@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  item_spinner_seleccion.xml — Elemento elegido, visible con el Spinner cerrado.
+  Lo infla PokemonSpinnerAdapter.getView(). El contorno y la flecha los dibuja
+  el fondo del Spinner (@drawable/bg_spinner_outlined); aquí va el texto con su
+  espacio interior: 16 dp a la izquierda y 48 dp a la derecha (la flecha).
+-->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/textoSeleccion"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:ellipsize="end"
+    android:maxLines="1"
+    android:paddingStart="16dp"
+    android:paddingEnd="48dp"
+    android:textAppearance="?attr/textAppearanceBodyLarge"
+    android:textColor="?attr/colorOnSurface" />

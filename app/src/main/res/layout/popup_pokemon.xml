@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  popup_pokemon.xml — Contenido de la ficha flotante (PopupWindow) del Pokémon elegido.
+  MainActivity lo infla y lo coloca dentro de un PopupWindow: el fondo redondeado
+  (@drawable/bg_ficha_flotante) y la sombra los pone la ventana, no este layout.
+  Un toque fuera de la ficha la cierra. Sus secciones continúan la numeración de
+  activity_main.xml (1 a 5): 6, 7 y 8.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- =========================================================
+         6. CABECERA DE LA FICHA
+         ========================================================= -->
+    <!-- Imagen del artículo + número, nombre y tipos (los tipos van como Chips) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- ShapeableImageView: imagen con forma Large del tema (esquinas de 16 dp) -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imagenPokemon"
+            android:layout_width="@dimen/tamano_imagen_ficha"
+            android:layout_height="@dimen/tamano_imagen_ficha"
+            android:background="?attr/colorSurfaceContainerHighest"
+            android:contentDescription="@string/descripcion_imagen"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_image"
+            app:shapeAppearance="?attr/shapeAppearanceCornerLarge" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textoNumero"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceLabelLarge"
+                android:textColor="?attr/colorPrimary" />
+
+            <TextView
+                android:id="@+id/textoNombre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceHeadlineSmall"
+                android:textColor="?attr/colorOnSurface" />
+
+            <!-- Los Chips de tipo se agregan desde Java (uno por tipo) -->
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/grupoTipos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                app:chipSpacingHorizontal="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- =========================================================
+         7. DESCRIPCIÓN DE WIKIDEX
+         ========================================================= -->
+    <!-- Indicador mientras llega la respuesta y texto de la introducción -->
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/progresoDetalle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:indeterminate="true" />
+
+    <TextView
+        android:id="@+id/textoDescripcion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/ficha_cargando"
+        android:textAppearance="?attr/textAppearanceBodyMedium"
+        android:textColor="?attr/colorOnSurfaceVariant" />
+
+    <!-- =========================================================
+         8. ACCIONES DE LA FICHA
+         ========================================================= -->
+    <!-- Indicación de cierre y botón de texto (mínimo énfasis) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/ficha_como_cerrar"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <Button
+            android:id="@+id/botonAbrirWikidex"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:text="@string/accion_abrir_wikidex"
+            app:icon="@drawable/ic_open_in_new" />
+    </LinearLayout>
+
+</LinearLayout>

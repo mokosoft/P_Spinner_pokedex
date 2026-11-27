@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  borde_spinner.xml — Color del contorno del Spinner según su estado.
+  Mismos roles que el campo de texto Outlined de Material 3 (m3_textfield_stroke_color):
+  deshabilitado = colorOnSurface al 12 %; normal = colorOutline.
+  Android evalúa los <item> de arriba hacia abajo y usa el primero que coincide.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:alpha="0.12"
+        android:color="?attr/colorOnSurface"
+        android:state_enabled="false" />
+    <item android:color="?attr/colorOutline" />
+</selector>

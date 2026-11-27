@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  bg_spinner_outlined.xml — Fondo del Spinner con el aspecto del campo «Outlined»
+  de Material 3: esquinas de 4 dp (forma ExtraSmall), contorno de 1 dp con
+  colorOutline y, al presionarlo, contorno de 2 dp con colorPrimary. La flecha se
+  dibuja como segunda capa a la derecha.
+  Sin <padding>: el espacio interior lo pone item_spinner_seleccion.xml; así el
+  Spinner no tiene padding y la lista desplegable (dropDownWidth="match_parent")
+  mide lo mismo que el Spinner.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Presionado: contorno de 2 dp con el rol primario -->
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="4dp" />
+                    <stroke
+                        android:width="2dp"
+                        android:color="?attr/colorPrimary" />
+                </shape>
+            </item>
+            <item
+                android:drawable="@drawable/ic_arrow_drop_down"
+                android:end="12dp"
+                android:gravity="end|center_vertical" />
+        </layer-list>
+    </item>
+
+    <!-- Normal o deshabilitado: el color lo decide @color/borde_spinner -->
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="4dp" />
+                    <stroke
+                        android:width="1dp"
+                        android:color="@color/borde_spinner" />
+                </shape>
+            </item>
+            <item
+                android:drawable="@drawable/ic_arrow_drop_down"
+                android:end="12dp"
+                android:gravity="end|center_vertical" />
+        </layer-list>
+    </item>
+</selector>

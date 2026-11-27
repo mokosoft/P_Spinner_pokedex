@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- dimens.xml — Medidas reutilizables de la pantalla y de la ficha flotante. -->
+<resources>
+    <!-- Margen de la pantalla y separación entre bloques -->
+    <dimen name="margen_pantalla">16dp</dimen>
+
+    <!-- Altura del Spinner: la misma que un campo de texto de Material 3 -->
+    <dimen name="alto_spinner">56dp</dimen>
+    <!-- Separación entre el Spinner y su lista desplegable -->
+    <dimen name="separacion_lista_spinner">4dp</dimen>
+
+    <!-- Ficha flotante: margen lateral, ancho máximo (tabletas) y elevación -->
+    <dimen name="margen_ficha">24dp</dimen>
+    <dimen name="ancho_maximo_ficha">480dp</dimen>
+    <dimen name="elevacion_ficha">6dp</dimen>
+    <dimen name="tamano_imagen_ficha">112dp</dimen>
+</resources>

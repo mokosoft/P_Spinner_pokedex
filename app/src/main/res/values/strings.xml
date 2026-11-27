@@ -1,0 +1,47 @@
+<resources>
+    <!-- Nombre de la app en el lanzador -->
+    <string name="app_name">Pokédex Spinner</string>
+
+    <!-- 1. Barra superior -->
+    <string name="titulo_pokedex">Pokédex</string>
+    <string name="subtitulo_cargando">Datos en línea de WikiDex</string>
+    <plurals name="subtitulo_total">
+        <item quantity="one">%d Pokémon en la Pokédex Nacional</item>
+        <item quantity="other">%d Pokémon en la Pokédex Nacional</item>
+    </plurals>
+    <string name="accion_recargar">Recargar lista</string>
+
+    <!-- 2. Buscador -->
+    <string name="hint_busqueda">Nombre o número</string>
+    <string name="ayuda_busqueda">Escribe el nombre completo, una parte o el número</string>
+    <string name="accion_buscar">Buscar</string>
+    <string name="error_busqueda_vacia">Escribe un nombre o parte de él</string>
+    <string name="error_sin_coincidencias">Ningún Pokémon coincide con «%1$s»</string>
+    <string name="ayuda_coincidencia">Coincidencia %1$d de %2$d · pulsa Buscar para la siguiente</string>
+
+    <!-- 3. Spinner -->
+    <string name="titulo_spinner">Pokédex Nacional</string>
+    <string name="descripcion_spinner">Elige un Pokémon para ver su ficha de WikiDex</string>
+    <string name="spinner_marcador">Selecciona un Pokémon</string>
+    <string name="formato_seleccion">%1$s  %2$s</string>
+    <string name="accion_ver_ficha">Ver ficha</string>
+
+    <!-- 4. Estado de la carga -->
+    <string name="estado_cargando">Descargando la lista de Pokémon desde WikiDex…</string>
+    <string name="estado_listo">Lista cargada: %1$d Pokémon. Elige uno o búscalo por nombre.</string>
+    <string name="error_sin_conexion">Sin conexión a Internet. Revisa la red y pulsa Reintentar.</string>
+    <string name="error_carga">No se pudo descargar la lista: %1$s</string>
+    <string name="accion_reintentar">Reintentar</string>
+
+    <!-- 5. Pie -->
+    <string name="creditos_wikidex">Datos e imágenes: WikiDex (wikidex.net) · textos bajo licencia CC BY-SA 3.0</string>
+
+    <!-- Ficha flotante -->
+    <string name="descripcion_imagen">Imagen del Pokémon en WikiDex</string>
+    <string name="ficha_cargando">Consultando WikiDex…</string>
+    <string name="ficha_sin_descripcion">WikiDex no tiene una introducción para este artículo.</string>
+    <string name="ficha_error">No se pudo obtener la ficha: %1$s</string>
+    <string name="ficha_como_cerrar">Toca fuera de la ficha para cerrarla</string>
+    <string name="accion_abrir_wikidex">Ver en WikiDex</string>
+    <string name="error_sin_navegador">No hay un navegador instalado para abrir el artículo</string>
+</resources>

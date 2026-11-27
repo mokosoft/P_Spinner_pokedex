@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  menu_principal.xml — Acciones de la barra superior (MaterialToolbar, app:menu).
+  showAsAction="ifRoom": el icono aparece en la barra si cabe; si no, pasa al
+  menú desbordado (tres puntos).
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/accion_recargar"
+        android:icon="@drawable/ic_refresh"
+        android:title="@string/accion_recargar"
+        app:showAsAction="ifRoom" />
+</menu>
