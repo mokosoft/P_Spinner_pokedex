@@ -1,9 +1,8 @@
 # Práctica 7 · Spinner con Material Design 3 y Material You: Pokédex con datos de WikiDex (Java)
 
 > **Asignatura:** Diseño y Desarrollo de Interfaces Móviles · **Carrera:** Ingeniería en Sistemas Computacionales  
-> **Institución:** TESOEM (TecNM) · **Autor:** M en S.C.D. Gustavo Moisés Romero González · **Versión:** 1.0 (25 de noviembre de 2026)
+> **Institución:** TESOEM (TecNM) · **Autor:** M en S.C.D. Gustavo Moisés Romero González
 
-Este README se genera a partir del manual de práctica (`scripts/build_readme.js`): el código que muestra se lee del proyecto y las salidas de terminal son las registradas al ejecutar los comandos. Los bloques de código largos están plegados; el código completo está en el repositorio.
 
 ## Contenido
 
